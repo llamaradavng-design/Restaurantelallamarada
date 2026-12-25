@@ -66,6 +66,7 @@ main>*{margin-top:44px}
 .sub{font:600 19px Barlow,sans-serif;margin-top:26px}
 .rep{list-style:none;margin:8px 0 14px}
 .res{text-align:center;padding:36px 20px;border-top:1px solid var(--lin);border-bottom:1px solid var(--lin)}
+.res blockquote{font:400 clamp(24px,6vw,34px)/1.25 Anton,Impact,sans-serif;color:var(--oro);max-width:22em;margin:18px auto 22px;text-wrap:balance}.res cite{display:block;font:400 15.5px Barlow,sans-serif;color:var(--sua);margin-top:8px}
 .res p{max-width:36em;margin:10px auto 18px}
 footer{margin-top:40px;color:var(--sua);font-size:15.5px;text-align:center}
 footer p+p{margin-top:6px}
@@ -89,7 +90,7 @@ nav div{justify-content:center}
 <p>Pizzas rectangulares, milanesas y carne a la parrilla en Vilanova i la Geltrú. Ven a la mesa o te lo llevamos a casa.</p>
 <div class="bts" style="margin-top:20px"><a class="b" href="tel:+34600301706">Reservar o pedir: 600 301 706</a><a class="b o" href="#carta">Ver la carta</a></div></div>
 </div></header>
-<nav aria-label="Secciones de la carta"><div><a href="#promos">Promos</a><a href="#pizzas">Pizzas</a><a href="#milanesas">Milanesas</a><a href="#carnes">Carnes</a><a href="#hamburguesas">Hamburguesas</a><a href="#tapas">Tapas</a><a href="#ensaladas">Ensaladas</a><a href="#empanadas">Empanadas</a><a href="#postres">Postres</a><a href="#bebidas">Bebidas</a><a href="#domicilio">A domicilio</a><a href="#donde">Horario</a></div></nav>
+<nav aria-label="Secciones de la carta"><div><a href="#promos">Promos</a><a href="#pizzas">Pizzas</a><a href="#milanesas">Milanesas</a><a href="#carnes">Carnes</a><a href="#hamburguesas">Hamburguesas</a><a href="#hotdogs">Hot dogs</a><a href="#tapas">Tapas</a><a href="#ensaladas">Ensaladas</a><a href="#empanadas">Empanadas</a><a href="#postres">Postres</a><a href="#bebidas">Bebidas</a><a href="#domicilio">A domicilio</a><a href="#donde">Horario</a><a href="#resenas">Reseñas</a></div></nav>
 <main class="w">
 <section id="promos" class="promo"><h2>Pide 2 o 3 pizzas y la Pepsi de 2 litros va gratis</h2>
 <ul><li><span>Dos pizzas medianas</span><b>23 €</b></li><li><span>Tres pizzas medianas</span><b>33 €</b></li><li><span>Dos pizzas grandes</span><b>34 €</b></li><li><span>Tres pizzas grandes</span><b>52 €</b></li></ul>
@@ -141,7 +142,7 @@ nav div{justify-content:center}
 <li><div class="l"><span class="n">Barbacoa</span><span class="p">12,00 €</span></div><p>Tomate, mozzarella, carne y salsa barbacoa.</p></li></ul></section>
 <section id="milanesas" class="cat an">
 <img src="img/milanesa.jpg" alt="" loading="lazy" width="750" height="300">
-<h2>Milanesas</h2><p class="nota">Todas van acompañadas de patatas fritas.</p>
+<h2>Milanesas</h2><p class="nota">De ternera o de pollo, siempre con patatas fritas.</p>
 <ul><li><div class="l"><span class="n">Clásica</span><span class="p">11,00 €</span></div><p>Carne rebozada.</p></li>
 <li><div class="l"><span class="n">Napolitana</span><span class="p">17,00 €</span></div><p>Jamón, bacon, mozzarella, tomate en rodajas y huevos.</p></li>
 <li><div class="l"><span class="n">Nápoles</span><span class="p">16,50 €</span></div><p>Mozzarella, tomate en rodajas, ajo y perejil.</p></li>
@@ -178,14 +179,20 @@ nav div{justify-content:center}
 <h2>Hamburguesas</h2>
 <ul><li><div class="l"><span class="n">Llamarada</span><span class="p">9,00 €</span></div></li>
 <li><div class="l"><span class="n">Clásica</span><span class="p">7,00 €</span></div></li>
-<li><div class="l"><span class="n">Cheeseburger</span><span class="p">11,00 €</span></div></li>
-<li><div class="l"><span class="n">Delux Chicken</span><span class="p">11,00 €</span></div></li>
-<li><div class="l"><span class="n">Honey Queen</span><span class="p">11,50 €</span></div></li>
-<li><div class="l"><span class="n">Onion Smash</span><span class="p">11,50 €</span></div></li>
-<li><div class="l"><span class="n">Royal Smash</span><span class="p">11,50 €</span></div></li>
-<li><div class="l"><span class="n">Dragón Fire</span><span class="p">12,50 €</span></div></li>
-<li><div class="l"><span class="n">Cheddar Tequeñona</span><span class="p">13,00 €</span></div></li>
-<li><div class="l"><span class="n">King's Trufa</span><span class="p">13,50 €</span></div></li></ul></section>
+<li><div class="l"><span class="n">Cheeseburger</span><span class="p">11,00 €</span></div><p>Doble smash de 90 g, cheddar, bacon y salsa barbacoa.</p></li>
+<li><div class="l"><span class="n">Delux Chicken</span><span class="p">11,00 €</span></div><p>Milanesa de pollo, cheddar, lechuga, tomate, cebolla y salsa alioli.</p></li>
+<li><div class="l"><span class="n">Honey Queen</span><span class="p">11,50 €</span></div><p>200 g de vacuno, queso de cabra, bacon, cebolla crujiente y salsa de miel y mostaza.</p></li>
+<li><div class="l"><span class="n">Onion Smash</span><span class="p">11,50 €</span></div><p>Doble smash de 90 g, cheddar, aros de cebolla, cebolla caramelizada y salsa barbacoa.</p></li>
+<li><div class="l"><span class="n">Royal Smash</span><span class="p">11,50 €</span></div><p>Doble smash de 90 g, cheddar, cebolla caramelizada, pepinillo y salsa de la casa.</p></li>
+<li><div class="l"><span class="n">Dragón Fire</span><span class="p">12,50 €</span></div><p>Doble smash de 90 g, cheddar, jalapeños, bacon y salsa picante.</p></li>
+<li><div class="l"><span class="n">Cheddar Tequeñona</span><span class="p">13,00 €</span></div><p>Doble smash de 90 g, cheddar, tequeños, bacon y salsa cheddar.</p></li>
+<li><div class="l"><span class="n">King's Trufa</span><span class="p">13,50 €</span></div><p>200 g de vacuno, cheddar, huevo, bacon y mayonesa de trufa.</p></li></ul></section>
+<section id="hotdogs" class="cat">
+
+<h2>Hot dogs</h2>
+<ul><li><div class="l"><span class="n">Street King</span><span class="p">7,00 €</span></div><p>Frankfurt en pan brioche, doble de cheddar y bacon.</p></li>
+<li><div class="l"><span class="n">Rockstar</span><span class="p">7,50 €</span></div><p>Frankfurt en pan brioche, cheddar, cebolla crujiente, bacon, jalapeños y mayonesa rockstar.</p></li>
+<li><div class="l"><span class="n">Bourbon Street</span><span class="p">8,50 €</span></div><p>Frankfurt en pan brioche, cheddar, cerdo desmechado y salsa barbacoa.</p></li></ul></section>
 <section id="tapas" class="cat">
 
 <h2>Tapas</h2>
@@ -200,7 +207,8 @@ nav div{justify-content:center}
 <li><div class="l"><span class="n">Nuggets con patatas</span><span class="p">7,50 €</span></div></li>
 <li><div class="l"><span class="n">Sevillanos</span><span class="p">9,00 €</span></div></li>
 <li><div class="l"><span class="n">Tequeños</span><span class="p">7,00 €</span></div></li>
-<li><div class="l"><span class="n">Aros de Cebolla</span><span class="p">6,50 €</span></div></li></ul></section>
+<li><div class="l"><span class="n">Aros de Cebolla</span><span class="p">6,50 €</span></div></li>
+<li><div class="l"><span class="n">Revoltijo de Jamón y Champiñones</span><span class="p">7,60 €</span></div></li></ul></section>
 <section id="ensaladas" class="cat">
 <img src="img/ensalada.jpg" alt="" loading="lazy" width="750" height="300">
 <h2>Ensaladas</h2>
@@ -263,7 +271,10 @@ nav div{justify-content:center}
 <p style="margin:16px 0">Plaza de Enxaneta 2, 08800 Vilanova i la Geltrú. Terraza y salón climatizado para 45 personas.</p>
 <a class="b o" href="https://www.google.com/maps/search/?api=1&query=Restaurante%20La%20Llamarada%2C%20Pla%C3%A7a%20de%20l'Enxaneta%202%2C%20Vilanova%20i%20la%20Geltr%C3%BA" target="_blank" rel="noopener">Cómo llegar</a></section>
 </div>
-<section class="res"><h2>¿Ya has comido con nosotros?</h2><p>Cuéntalo en Google. Nos ayuda a mejorar y a que más gente de la zona nos encuentre.</p><a class="b" href="https://g.page/r/CXABZvDkKoP0EBE/review" target="_blank" rel="noopener">Dejar una reseña</a></section>
+<section class="res" id="resenas"><h2>4,4 sobre 5 en Google</h2>
+<p>Con 163 reseñas, y 131 de ellas son de cinco estrellas. Lo que más nombran: las pizzas, la milanesa y la parrillada.</p>
+<blockquote>«Desde el primer momento te hacen sentir como en casa»<cite>Raúl, reseña de Google, diciembre de 2026</cite></blockquote>
+<div class="bts"><a class="b o" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Llamarada%20Vilanova" target="_blank" rel="noopener">Leer las reseñas</a><a class="b" href="https://g.page/r/CXABZvDkKoP0EBE/review" target="_blank" rel="noopener">Dejar la tuya</a></div></section>
 </main>
 <footer class="w"><p>Restaurante La Llamarada · <a href="tel:+34600301706">600 301 706</a> · <a href="tel:+34938144831">938 144 831</a></p>
 <p><a href="https://www.instagram.com/lallamaradavng/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=100006307038797" target="_blank" rel="noopener">Facebook</a></p>
